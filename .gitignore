@@ -1,0 +1,16 @@
+# 1. Virtual Environment Folder
+# This line ignores your venv folder, preventing it from being pushed to Git.
+venv/
+
+# 2. Python compiled files
+# This ignores compiled .pyc files and the __pycache__ folder.
+__pycache__/
+*.pyc
+
+# 3. VS Code Local Settings (Generally ignored)
+# This ignores the folder containing user-specific VS Code settings for the workspace.
+.vscode/
+
+# 4. Jupyter Notebook Checkpoints (If they exist)
+# This ignores temporary files created by Jupyter (or VS Code's Jupyter extension) for autosaving notebooks.
+.ipynb_checkpoints
